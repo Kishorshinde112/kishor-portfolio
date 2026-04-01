@@ -22,6 +22,7 @@ export default function Nav() {
     { name: "Projects", href: "#projects" },
     { name: "Capabilities", href: "#capabilities" },
     { name: "Experience", href: "#experience" },
+    { name: "Education", href: "#education" },
     { name: "Contact", href: "#contact" },
   ];
 
