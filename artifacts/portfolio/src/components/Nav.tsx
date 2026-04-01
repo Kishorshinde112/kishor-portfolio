@@ -78,9 +78,15 @@ export default function Nav() {
             >
               {theme === "dark" ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
             </Button>
-            <Button variant="outline" className="ml-2 font-mono text-xs hidden lg:inline-flex">
-              Resume
-            </Button>
+            <a
+              href="https://www.linkedin.com/in/kishor-shinde-b9129923b/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Button variant="outline" className="ml-2 font-mono text-xs hidden lg:inline-flex">
+                Resume
+              </Button>
+            </a>
           </div>
         </nav>
 
@@ -138,9 +144,16 @@ export default function Nav() {
             >
               <FaLinkedin className="w-6 h-6" />
             </a>
-            <Button variant="outline" className="ml-auto font-mono text-xs">
-              Resume
-            </Button>
+            <a
+              href="https://www.linkedin.com/in/kishor-shinde-b9129923b/"
+              target="_blank"
+              rel="noreferrer"
+              className="ml-auto"
+            >
+              <Button variant="outline" className="font-mono text-xs">
+                Resume
+              </Button>
+            </a>
           </div>
         </div>
       )}

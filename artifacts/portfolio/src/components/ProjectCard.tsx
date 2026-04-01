@@ -89,6 +89,16 @@ export default function ProjectCard({ title, subtitle, summary, impact, stack, d
                 <h4 className="font-mono font-semibold text-foreground mb-1 uppercase tracking-tight text-xs">Highlights</h4>
                 <p className="text-muted-foreground leading-relaxed">{details.highlights}</p>
               </div>
+              <div>
+                <h4 className="font-mono font-semibold text-foreground mb-1 uppercase tracking-tight text-xs">Stack</h4>
+                <div className="flex flex-wrap gap-2">
+                  {stack.map((tech) => (
+                    <Badge key={tech} variant="secondary" className="font-mono text-[10px] uppercase tracking-wider">
+                      {tech}
+                    </Badge>
+                  ))}
+                </div>
+              </div>
             </div>
           </motion.div>
         )}
