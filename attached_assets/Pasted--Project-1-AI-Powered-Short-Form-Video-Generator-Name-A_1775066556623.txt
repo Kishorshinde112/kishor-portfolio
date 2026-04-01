@@ -1,0 +1,94 @@
+🔷 Project 1: AI-Powered Short-Form Video Generator
+Name: AI-Powered Short-Form Video Generator
+The Impact:
+Fully automated the end-to-end creation and publishing of short-form video content — from script generation to AI voiceover, AI image/video synthesis, and direct upload to multiple social networks. Eliminated hours of manual video production by chaining 4+ AI models into a single trigger-to-publish pipeline.
+The Tech Used:
+n8n, OpenAI, Flux (image gen), Kling (video gen), ElevenLabs (TTS/voiceover), Social Media APIs (multi-platform upload), Oracle Cloud VPS
+🔷 Project 2: ILNM Hybrid Blog Agent — ChatGPT + Gemini
+Name: Hybrid AI Blog Agent (ilovenavimumbai.com)
+The Impact:
+Built a production-grade AI blog writing agent that simultaneously leverages two competing LLMs — ChatGPT and Gemini — in a hybrid orchestration pipeline. Automated deep research, content drafting, and SEO-optimized blog publishing for a live local content website, reducing blog production time from hours to minutes.
+The Tech Used:
+n8n, OpenAI (ChatGPT), Google Gemini, SearXNG (self-hosted search), Jina AI (web reader), Oracle Cloud VPS, Webhook triggers
+
+🔷 Project 3: Clawd's Elite Deep Research Writer
+Name: Elite Deep Research AI Writer (Jina Powered)
+The Impact:
+Automated end-to-end deep research and long-form content writing by crawling and extracting live web data, processing it through an AI writing pipeline, and producing publication-ready articles. Solved the problem of manually researching and writing SEO content by turning any topic input into a fully researched, structured blog post automatically.
+The Tech Used:
+n8n, Claude (Anthropic), Jina AI (web reader & semantic search), SearXNG (self-hosted search), Oracle Cloud VPS, Webhook triggers
+
+
+also other projects 
+
+this is from ; digital ocean vps 4 gb ram 2 cpu ; "  🦞 OpenClaw
+  Flagship Personal AI Assistant & Multi-Channel Gateway
+   * Description: A sophisticated, self-hosted AI framework that turns LLMs into a personal assistant accessible via any messaging platform (WhatsApp,
+     Telegram, Discord, Slack, etc.).
+   * Key Features: Multi-channel messaging integration, Plugin SDK for custom skills, interactive Live Canvas, voice support, and a privacy-first local
+     memory system.
+   * Tech Stack: Node.js (TypeScript), pnpm Workspaces, PM2, SQLite, and local embedding models.
+
+  🌍 GEO Content Factory
+  Automated Intelligence & Research Engine
+   * Description: A high-performance Docker-based stack designed for unlimited web scraping and automated content research. It streamlines the pipeline from
+     meta-search to deep data extraction.
+   * Key Components: n8n (Workflow Automation), SearXNG (Meta-Search), Crawl4AI (Advanced Scraping), and Redis (Content Caching).
+   * Tech Stack: Docker Compose, n8n, Python (Crawl4AI), Redis.
+
+  🛡️ Wireguard-DO
+  Private VPN Infrastructure
+   * Description: A streamlined deployment of a Wireguard VPN server optimized for DigitalOcean, providing secure, high-speed encrypted tunnels for remote
+     access and private browsing.
+   * Tech Stack: Docker, Wireguard, LinuxServer.io.
+
+  🛠️ Developer Utilities
+   * html2md: A Node.js CLI tool that leverages Pandoc to transform HTML into clean Markdown, optimized for AI consumption and documentation.
+   * n8n-setup: A custom Bash automation script for rapid deployment of n8n instances with integrated SSL (Caddy) and Docker configuration.
+
+  Portfolio Keywords: AI Orchestration, DevOps/Infrastructure, Workflow Automation, Multi-channel Integration, Full-stack TypeScript."
+
+
+
+this is from oracle vps :"ampere a1 4 cpu 24 gb ram " : "Here is a concise summary of your key projects, highlighting their purpose, technical stack, and impact, which you can use for your portfolio website:
+
+
+  1. KishorLab ContentOps (AI Blog Writer Stack)
+   * Purpose: An end-to-end automated system for high-quality content generation and management.
+   * Technical Stack: n8n (logic engine), Directus (dashboard), Ollama (local models like Qwen 30B), PostgreSQL, and Docker on Oracle Cloud ARM VPS.
+   * Key Role: Architected a multi-service pipeline that automates the entire content lifecycle—from ideation and drafting to final publication on
+     blog.kishorlab.dev.
+
+
+  2. Hermes: Multi-Channel AI Assistant Platform
+   * Purpose: A versatile AI assistant framework designed for multi-platform engagement (Telegram, Discord, WhatsApp).
+   * Technical Stack: Node.js, TypeScript, OpenAI GPT-4o, Google Gemini 1.5 Flash, OpenRouter, and Whisper (STT).
+   * Key Features: Advanced Speech-to-Text (STT) integration, session memory management, and dynamic persona-based interactions (from technical expert to
+     creative pirate).
+
+
+  3. OpenClaw: Versatile AI Agent Framework
+   * Purpose: A robust, highly configurable AI agent platform with a focus on extensibility and distributed tool use.
+   * Technical Stack: Node.js, Groq (Llama 3.3 70B), Ollama, Firecrawl (web scraping), and SearXNG.
+   * Key Features: Plugin architecture (e.g., Firecrawl for clean Markdown extraction), complex memory search using Gemini embeddings, and flexible model
+     fallback strategies.
+
+
+  4. n8n-MCP Integration
+   * Purpose: A bridge connecting n8n workflow automation with the Model Context Protocol (MCP), allowing AI models to use workflows as modular tools.
+   * Technical Stack: TypeScript, @modelcontextprotocol/sdk, n8n-workflow, Express, and SQLite.
+   * Impact: Empowers LLMs with the ability to execute complex, multi-step automation tasks directly through standard protocol interfaces.
+
+
+  5. Nanobot: Search-Enabled Telegram Agent
+   * Purpose: A lightweight, conversational AI agent optimized for speed and real-time research.
+   * Technical Stack: Python, Groq (Llama 3.3 70B), DuckDuckGo Search API, and Telegram Bot API.
+   * Role: Developed a fast-responding agent that specializes in real-time web research and task execution via a simple conversational interface.
+
+
+  6. AI-Optimized Web Crawling (Crawl4AI / Firecrawl)
+   * Purpose: Specialized tools for converting raw web data into clean, LLM-ready Markdown.
+   * Technical Stack: Python, self-hosted Firecrawl instance, and Crawl4AI.
+   * Function: Bridges the gap between massive web datasets and the specific context requirements of modern large language models.
+
+                                                                        "

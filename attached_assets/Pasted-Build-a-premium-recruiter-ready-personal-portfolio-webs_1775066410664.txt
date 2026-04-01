@@ -1,0 +1,249 @@
+Build a premium, recruiter-ready personal portfolio website for me.
+
+Project goal:
+Create a modern, highly polished, responsive portfolio website for a Software Engineer (AI & Automation). This website should help me get hired for software engineering, backend, automation, AI systems, and infrastructure-oriented roles. It must feel custom-built, technically credible, and visually strong — not like a generic AI-generated portfolio template.
+
+Core positioning:
+I am Kishor Shinde, a Software Engineer (AI & Automation) based in Navi Mumbai, India. I build event-driven AI systems, autonomous workflows, self-hosted infrastructure, and production-grade automation pipelines. I am open to remote and on-site roles.
+
+Important constraints:
+- Do NOT mention any company names or client names anywhere on the website.
+- Keep the website evergreen, so all project descriptions must be framed generically like “built a system,” “architected a pipeline,” “designed an internal platform,” etc.
+- The tone should be technically strong, concise, and professional.
+- Avoid startup buzzword fluff.
+- Avoid generic hero lines like “turning ideas into reality” or “welcome to my portfolio.”
+- Do not make it sound like a student portfolio, even though I am still completing my degree.
+- This is a real engineering portfolio, not a design showcase.
+
+Website style direction:
+- Clean, elite, engineering-focused aesthetic.
+- Feels like a mix of: modern systems engineer portfolio + AI infra operator + backend architect.
+- Use a dark/light theme toggle.
+- Strong typography, excellent spacing, subtle motion.
+- No cheesy glowing blobs, no purple AI gradients, no overused template cards.
+- Use a restrained palette with neutral surfaces and one accent color.
+- Make it look expensive and intentional.
+- Design should feel more “technical product engineer” than “marketing creative.”
+- Left-aligned content preferred over overly centered layouts.
+- Mobile-first, fully responsive, very clean on phone and desktop.
+- Add subtle animations only where they improve quality.
+- Keep accessibility, performance, and readability high.
+
+Tech requirements:
+- Use a modern React stack inside Replit.
+- Prefer Next.js or Vite + React if simpler in Replit.
+- Use TypeScript.
+- Use Tailwind CSS or a similarly robust styling system.
+- Create clean reusable components.
+- Use semantic HTML and accessible structure.
+- Include favicon and SEO metadata.
+- Add Open Graph metadata.
+- Include smooth scrolling and tasteful transitions.
+- No backend required unless necessary for contact form. If contact form is static, make it polished and realistic.
+
+Site structure:
+Build the following sections/pages in a single polished website:
+
+1. Hero
+2. About
+3. Selected Projects
+4. Engineering Focus / Capabilities
+5. Experience Snapshot
+6. Education
+7. Contact
+
+Navigation:
+- Sticky header
+- Logo/wordmark for “Kishor Shinde” or “KishorLab”
+- Nav links that scroll to sections
+- Theme toggle
+- Resume button placeholder
+- GitHub and LinkedIn icons
+
+Hero section requirements:
+- Main title:
+  “Software Engineer (AI & Automation)”
+- Subtitle:
+  “I design and ship event-driven AI systems that turn manual workflows into autonomous pipelines — from multi-model content engines and research agents to production-ready automation on Dockerized VPS infrastructure.”
+- Supporting metadata:
+  “Navi Mumbai, India · Open to remote and on-site roles”
+- Include CTA buttons:
+  1. View Projects
+  2. Contact Me
+- Add a small technical summary panel or stats panel beside or below the hero, such as:
+  - AI Workflow Automation
+  - Self-Hosted Infrastructure
+  - Multi-Model AI Systems
+  - Scraping & Research Pipelines
+- The hero should immediately communicate that I build real production systems.
+
+About section:
+Write a strong concise about section using this positioning:
+I’m a Software Engineer and Automation Specialist focused on building self-hosted AI systems, event-driven workflows, autonomous agents, and production-ready backend automations. I work across orchestration, infrastructure, web data extraction, LLM integrations, and internal tooling. I enjoy turning manual, repetitive, or fragmented work into scalable systems that are reliable, observable, and extensible.
+
+Selected projects:
+Create polished case-study style project cards with expandable details or modal/detail view.
+Use these as the main featured projects:
+
+Project 1:
+Title: AI-Powered Short-Form Video Generator
+Summary:
+Built a fully automated pipeline for short-form video creation and publishing, covering script generation, AI voiceover, image/video synthesis, and direct upload to multiple social platforms.
+Impact:
+Eliminated hours of manual production by chaining 4+ AI models into a single trigger-to-publish workflow.
+Stack:
+n8n, OpenAI, Flux, Kling, ElevenLabs, social media APIs, Oracle Cloud VPS
+
+Project 2:
+Title: Hybrid AI Blog Agent
+Subtitle: ilovenavimumbai.com
+Summary:
+Built a production-grade AI blog writing system that orchestrates ChatGPT and Gemini together for deep research, drafting, and SEO-oriented publishing.
+Impact:
+Reduced blog production time from hours to minutes for a live content website.
+Stack:
+n8n, OpenAI, Google Gemini, SearXNG, Jina AI, Oracle Cloud VPS, webhook triggers
+
+Project 3:
+Title: Elite Deep Research AI Writer
+Summary:
+Built an automated long-form research and writing pipeline that crawls live web data, extracts structured context, and produces publication-ready articles from a single topic input.
+Impact:
+Turned manual SEO research and writing into an automated end-to-end pipeline.
+Stack:
+n8n, Claude, Jina AI, SearXNG, Oracle Cloud VPS, webhooks
+
+Project 4:
+Title: OpenClaw
+Subtitle: Personal AI Assistant & Multi-Channel Gateway
+Summary:
+Built a self-hosted AI assistant platform accessible across messaging channels like WhatsApp, Telegram, Discord, and Slack.
+Key points:
+Multi-channel messaging integration, plugin SDK, interactive live canvas, voice support, privacy-first local memory.
+Stack:
+Node.js, TypeScript, pnpm workspaces, PM2, SQLite, local embedding models
+
+Project 5:
+Title: GEO Content Factory
+Summary:
+Built a Docker-based intelligence and research stack for unlimited web scraping and automated content extraction.
+Key points:
+Combines search, deep crawling, workflow orchestration, and content caching into a reusable research engine.
+Stack:
+Docker Compose, n8n, SearXNG, Crawl4AI, Python, Redis
+
+Project 6:
+Title: n8n-MCP Integration
+Summary:
+Built a bridge between n8n workflows and the Model Context Protocol so AI models can invoke workflows as modular tools.
+Impact:
+Enabled LLMs to trigger complex multi-step automations through a standard protocol interface.
+Stack:
+TypeScript, @modelcontextprotocol/sdk, n8n-workflow, Express, SQLite
+
+Project 7:
+Title: KishorLab ContentOps
+Summary:
+Architected an end-to-end AI content generation stack that automates ideation, drafting, and publication.
+Stack:
+n8n, Directus, Ollama, PostgreSQL, Docker, Oracle Cloud ARM VPS
+
+Project 8:
+Title: Digital Footprint Tracker
+Summary:
+Built a web application that analyzes online presence and aggregates public data trails into a unified dashboard with visual mapping of digital exposure.
+Stack:
+React, Node.js, REST APIs
+
+For each project card:
+- Show title, short summary, stack tags, and impact
+- Include a “View case study” interaction
+- In expanded view, include:
+  - Problem
+  - Architecture / workflow
+  - Stack
+  - Outcome
+  - Engineering highlights
+- Keep language concise and credible
+- Do not invent fake metrics if they are not given
+- It is okay to use qualitative impact like “reduced manual effort,” “fully automated,” or “production-grade”
+
+Engineering Focus / Capabilities section:
+Create a strong section that organizes my skills into categories, such as:
+- Workflow Automation
+- AI Orchestration
+- Backend Systems
+- Self-Hosted Infrastructure
+- Web Scraping & Research Pipelines
+- Developer Tooling
+
+Within these categories, highlight the technologies most relevant to hiring managers:
+- n8n & workflow automation
+- Node.js / TypeScript
+- Docker & Linux VPS
+- LLM APIs & local models
+- Web scraping & data pipelines
+
+Experience snapshot:
+Create a short professional timeline section based on this:
+- Digital Research Executive (AI & Automation Tools)
+- Since Nov 2025
+- Work includes architecting self-hosted AI pipelines, building scraping systems, integrating LLMs into backend workflows, and creating internal tracking systems for service delivery and SLA visibility
+Important:
+- Do NOT mention employer/company name
+- Make it sound production-focused and engineering-relevant
+
+Education section:
+- BSc in Information Technology
+- University of Mumbai
+- Expected 2026
+- Also mention that my final year capstone project is Digital Footprint Tracker
+Keep this section concise and professional.
+
+Contact section:
+Include:
+- Email: mykishorshinde@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kishor-shinde-b9129923b/
+- GitHub: https://github.com/Kishorshinde112
+- Portfolio / domain reference: kishorlab.dev
+Add a strong closing line for hiring managers or collaborators.
+
+Content rules:
+- Make all writing sharp, technical, and believable.
+- Avoid generic AI-generated filler phrases.
+- Avoid words like “passionate,” “dynamic,” “innovative” unless truly needed.
+- Keep everything skimmable.
+- Use strong section headings.
+- Make project descriptions sound like systems engineering work, not school assignments.
+- Preserve an evergreen tone with no employer names.
+
+UX details:
+- Add hover states, subtle reveal animations, and polished cards.
+- Add filtering or tabs for projects if useful, such as:
+  - AI Automation
+  - Agents
+  - Infrastructure
+  - Tools
+- Add a timeline or architecture-inspired visual language.
+- Add tasteful code/system motifs, but keep it elegant.
+- Use icons where useful, but don’t overdo them.
+- Make project sections feel like case studies, not just a gallery.
+
+SEO:
+- Optimize title, description, and structured headings for:
+  “Software Engineer AI Automation”
+  “Automation Engineer Portfolio”
+  “n8n Developer”
+  “AI Workflow Engineer”
+  “Node.js TypeScript Automation”
+- Generate good metadata for social sharing.
+
+Code quality:
+- Produce clean, maintainable code and reusable components.
+- Avoid bloated dependencies.
+- Make the project easy to edit later.
+- Include comments only where helpful.
+- Ensure the site runs properly in Replit without extra manual fixing.
+
+Final instruction:
+Build the full website in one pass with polished content, strong UI, responsive layout, and production-quality frontend structure. Make intelligent design decisions where needed, but stay faithful to the positioning and content above. Do not ask me follow-up questions unless absolutely necessary—make strong defaults and complete the best possible version.
